@@ -1,0 +1,11 @@
+{
+  "name": "iron-tactics",
+  "version": "2.0.0",
+  "description": "A turn-based tactics game for make.fun",
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "build": "node main.mjs"
+  },
+  "license": "MIT"
+}
